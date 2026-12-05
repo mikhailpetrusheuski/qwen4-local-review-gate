@@ -6,7 +6,7 @@ A one-file C# reviewer for staged diffs behind Ollama's OpenAI-compatible endpoi
 [![.NET 10+](https://img.shields.io/badge/.NET_SDK-10%2B-512BD4)](https://dotnet.microsoft.com/)
 [![Stars](https://img.shields.io/github/stars/mikhailpetrusheuski/qwen4-local-review-gate?style=social)](https://github.com/mikhailpetrusheuski/qwen4-local-review-gate/stargazers)
 
-Read the write-up: [Qwen4 Has a 1M Context Window. Your .NET Client Won't Get It by Default](https://medium.com/@mikhail.petrusheuski)
+Read the write-up: [Qwen4 Has a 1M Context Window. Your .NET Client Won't Get It by Default](https://medium.com/@mikhail.petrusheuski/qwen4-has-a-1m-context-window-your-net-client-wont-get-it-by-default-1e0b78ebb2d4)
 
 ## Why it exists
 
