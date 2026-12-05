@@ -1,0 +1,3 @@
+# Illustrative. Pick a context your hardware can hold, then check it with `ollama ps`.
+FROM qwen4:35b-a3b-q4_K_M
+PARAMETER num_ctx 65536

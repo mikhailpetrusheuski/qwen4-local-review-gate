@@ -1,0 +1,11 @@
+diff --git a/src/OrderService.cs b/src/OrderService.cs
+--- a/src/OrderService.cs
++++ b/src/OrderService.cs
+@@ -1,4 +1,7 @@
+ public sealed class OrderService(HttpClient http)
+ {
+     public async Task<string> GetAsync(int id, CancellationToken ct) =>
+         await http.GetStringAsync($"/orders/{id}", ct);
++
++    public string Get(int id) => GetAsync(id, CancellationToken.None).Result;
+ }
